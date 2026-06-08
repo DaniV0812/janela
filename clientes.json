@@ -1,0 +1,29 @@
+[
+  {
+    "Titular": "Pedro Almeida Santos",
+    "Agência": "4821",
+    "Número": "55678-9",
+    "CPF": "444.555.666-77",
+    "Saldo": "R$ 7.350,20",
+    "Senha": "Pedro@2026",
+    "Chave PIX": "pedro.santos@exemplo.com"
+  },
+  {
+    "Titular": "Mariana Costa Ferreira",
+    "Agência": "7315",
+    "Número": "22334-5",
+    "CPF": "555.666.777-88",
+    "Saldo": "R$ 1.890,75",
+    "Senha": "Mari#2026",
+    "Chave PIX": "mariana.ferreira@exemplo.com"
+  },
+  {
+    "Titular": "Rafael Oliveira Martins",
+    "Agência": "8642",
+    "Número": "99001-2",
+    "CPF": "666.777.888-99",
+    "Saldo": "R$ 12.450,60",
+    "Senha": "Rafael!2026",
+    "Chave PIX": "41988887777"
+  }
+]
